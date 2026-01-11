@@ -1,0 +1,52 @@
+{
+  "id": "vtmv5compendiumrus",
+  "title": "VTM_V5_Compendium_RUS",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "Stein312",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "VTM_V5_Compendium_RUS_Journal",
+      "label": "VTM_V5_Compendium_RUS_Journal",
+      "path": "packs/VTM_V5_Compendium_RUS_Journal",
+      "type": "JournalEntry",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "VTM_V5_Compendium_RUS_Subject",
+      "label": "VTM_V5_Compendium_RUS_Subject",
+      "path": "packs/VTM_V5_Compendium_RUS_Subject",
+      "type": "Item",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "wod5e",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "description": ""
+}
